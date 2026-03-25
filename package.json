@@ -7,9 +7,9 @@
     "npm": ">=7.0.0"
   },
   "scripts": {
-    "build:frontend": "npm run build:deploy --prefix ./frontend",
-    "build:admin": "npm run build:deploy --prefix ./admin",
+    "build:frontend": "node init && npm run build:deploy --prefix ./frontend",
+    "build:admin": "node init && npm run build:deploy --prefix ./admin",
     "install:backend": "npm ci --prefix ./backend",
-    "build:production": "npm run build:frontend && npm run build:admin && npm run install:backend"
+    "build:production": "node init && npm run build:frontend && npm run build:admin && npm run install:backend"
   }
 }

@@ -8,9 +8,9 @@
     "npm": ">=7.0.0"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "build:deploy": "npm ci --include=dev && vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
+    "build:deploy": "node init && npm ci --include=dev && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
